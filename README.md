@@ -1,1 +1,1 @@
-# My GitHub pages read me
+# My GitHub page
